@@ -1,0 +1,17 @@
+Hardware Design License
+
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+Unless otherwise noted, the hardware design files in this repository are licensed under the
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal.
+
+This includes, but is not limited to:
+- fabrication drawings
+- CAD exports
+- assembly models
+- structural design assets
+
+You may obtain a copy of the license at:
+https://ohwr.org/cern_ohl_s_v2.txt
+
+If you redistribute this repository or derivative hardware design documentation, preserve this notice.
