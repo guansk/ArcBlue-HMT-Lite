@@ -17,7 +17,7 @@ C42 is a camera-and-mount integrated platform designed to deliver professional-g
 - guiding capability without requiring an additional guide scope
 - a full-frame cooled camera architecture
 
-Learn more at [arcblue.ai](https://arcblue.ai).
+Learn more at [arcblue.net](https://arcblue.net).
 
 ## Overview
 

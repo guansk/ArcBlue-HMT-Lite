@@ -17,7 +17,7 @@ C42 是一套相机与云台一体化平台，机身大致为单反相机尺寸�
 - 无需额外导星镜即可实现导星
 - 采用全画幅冷冻相机架构
 
-更多信息可访问 [arcblue.ai](https://arcblue.ai)。
+更多信息可访问 [arcblue.net](https://arcblue.net)。
 
 ## 项目概述
 
